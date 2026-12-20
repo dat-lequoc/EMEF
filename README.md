@@ -108,3 +108,7 @@ If you find our work useful in your research, please cite with:
   pages={1710-1718} 
   }
 ```
+
+## Fork license
+
+Original contributions by dat-lequoc in this fork are licensed under [MITNC-1.0](LICENSE-MITNC).
